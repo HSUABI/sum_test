@@ -3,10 +3,10 @@
 int sum(int n)
 {
 	int i;
-	int sum_=0;
-	for(i=0; i<n;i++)
+	int sum_ = 0;
+	for (i = 1; i <= n; i++)
 	{
-		sum_+=i;
+		sum_ += i;
 	}
 	return sum_;
 }
